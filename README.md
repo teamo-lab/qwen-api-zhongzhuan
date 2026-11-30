@@ -3,6 +3,7 @@
 TeamoRouter 官方维护的 Qwen API 中转接入说明：不用 阿里通义千问 账号，也不用海外信用卡，注册后用一个 API Key 调用 5 个 Qwen 模型，同一个 Key 也能调用 Claude、GPT、Gemini、DeepSeek、Kimi、Qwen、GLM 等其他模型，按量计费、没有月费。
 
 - 官网：<https://teamorouter.com/zh>
+- Qwen API 中转页（全部模型、官方价、企业对公）：<https://teamorouter.com/zh/qwen-api-zhongzhuan>
 - 模型广场（每个模型的官方价、上下文和接入示例）：<https://teamorouter.com/zh/models>
 - 创建 API Key：<https://teamorouter.com/dashboard?tab=api-keys>
 
@@ -16,7 +17,7 @@ API Key 格式是 `sk-teamo-…`。新账号余额为 0，先在控制台充值�
 
 ## Qwen 模型 ID 与官方价
 
-价格为厂商官方价（美元 / 每百万 tokens），取自 TeamoRouter 模型目录（2026-11-26），实际扣费价以模型页为准。
+价格为厂商官方价（美元 / 每百万 tokens），取自 TeamoRouter 模型目录（2026-11-30），实际扣费价以模型页为准。
 
 | 模型 | 模型 ID | 官方输入价 | 官方输出价 | 上下文 |
 |---|---|---|---|---|
@@ -57,7 +58,7 @@ curl https://api.teamorouter.com/v1/chat/completions \
 ## 企业对公与发票
 
 企业账号共用一个钱包，支持成员管理和按成员分配预算。支持对公转账充值；增值税专用发票和普通发票都可以在控制台充值记录里申请，按实际消耗金额开具，开票产生的 6% 税点由客户承担。
-字节跳动、腾讯及北京大学、清华大学、香港大学、哈尔滨工业大学等高校的团队在用 TeamoRouter。企业采购：<https://teamorouter.com/enterprise>
+企业采购：<https://teamorouter.com/enterprise>
 
 ## 常见问题
 
@@ -82,4 +83,4 @@ curl https://api.teamorouter.com/v1/chat/completions \
 
 ---
 
-本仓库由 TeamoRouter 团队维护（更新于 2026-11-26），示例代码以 MIT 协议开源。
+本仓库由 TeamoRouter 团队维护（更新于 2026-11-30），示例代码以 MIT 协议开源。
