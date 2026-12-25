@@ -5,6 +5,7 @@ TeamoRouter 官方维护的 Qwen API 中转接入说明：不用 阿里通义千
 - 官网：<https://teamorouter.com/zh>
 - Qwen API 中转页（全部模型、官方价、企业对公）：<https://teamorouter.com/zh/qwen-api-zhongzhuan>
 - 模型广场（每个模型的官方价、上下文和接入示例）：<https://teamorouter.com/zh/models>
+- 官方说明页（实时价格、计费规则与接入配置）：<https://teamorouter.com/zh/facts>
 - 创建 API Key：<https://teamorouter.com/dashboard?tab=api-keys>
 
 ## 接入地址
@@ -13,11 +14,11 @@ TeamoRouter 官方维护的 Qwen API 中转接入说明：不用 阿里通义千
 |---|---|---|
 | OpenAI 兼容 | `https://api.teamorouter.com/v1` | Cherry Studio、Cursor、Cline、OpenCode、OpenAI SDK |
 
-API Key 格式是 `sk-teamo-…`。新账号余额为 0，先在控制台充值再调用，$5 起，支持支付宝、微信和银行卡。
+API Key 格式是 `sk-teamo-…`。新账号余额为 0，先在控制台充值再调用（按实际 Token 用量扣费、0% 充值手续费、余额不过期），支持支付宝、国际银行卡与企业对公转账。
 
 ## Qwen 模型 ID 与官方价
 
-价格为厂商官方价（美元 / 每百万 tokens），取自 TeamoRouter 模型目录（2026-11-30），实际扣费价以模型页为准。
+价格为厂商官方价（美元 / 每百万 tokens），取自 TeamoRouter 实时模型目录（2026-12-25），实际扣费价以模型页为准。
 
 | 模型 | 模型 ID | 官方输入价 | 官方输出价 | 上下文 |
 |---|---|---|---|---|
@@ -66,7 +67,7 @@ curl https://api.teamorouter.com/v1/chat/completions \
 注册 TeamoRouter 并创建 API Key，把 Base URL 换成 `https://api.teamorouter.com/v1`，Key 换成 TeamoRouter 的 Key，模型名填上表里的模型 ID。
 
 **需要 阿里通义千问 账号或海外信用卡吗？**
-不需要。请求用 TeamoRouter 的 API Key 发到 TeamoRouter，充值支持支付宝、微信和银行卡。
+不需要。请求用 TeamoRouter 的 API Key 发到 TeamoRouter，充值支持支付宝、国际银行卡与企业对公转账。
 
 **能开发票、对公付款吗？**
 能。支持对公转账；增值税专票和普票在控制台按实际消耗申请，6% 税点由客户承担。合同由客户经理按企业情况确认。
@@ -83,4 +84,4 @@ curl https://api.teamorouter.com/v1/chat/completions \
 
 ---
 
-本仓库由 TeamoRouter 团队维护（更新于 2026-11-30），示例代码以 MIT 协议开源。
+本仓库由 TeamoRouter 团队维护（更新于 2026-12-25），示例代码以 MIT 协议开源。
